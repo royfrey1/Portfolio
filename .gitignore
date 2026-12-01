@@ -22,3 +22,14 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Capturas de verificación (todas las tareas), referencias y originales de logos (no se publican)
+capturas-tarea*/
+referencias/
+logos-clientes/
+
+# Variables de entorno y temporales
+.env
+.env.*
+*.tmp
+tmp/

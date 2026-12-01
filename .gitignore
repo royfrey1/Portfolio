@@ -33,3 +33,6 @@ logos-clientes/
 .env.*
 *.tmp
 tmp/
+
+# Notas internas del proyecto (solo locales; el repo es público)
+ESTRUCTURA.md
